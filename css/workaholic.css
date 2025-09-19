@@ -1,0 +1,199 @@
+/***
+    The new CSS reset - version 1.11.3 (last updated 25.08.2024)
+    GitHub page: https://github.com/elad2412/the-new-css-reset
+***/
+*:where(:not(html, iframe, canvas, img, svg, video, audio):not(svg *, symbol *)) {
+  all: unset;
+  display: revert;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+a, button {
+  cursor: revert;
+}
+
+ol, ul, menu, summary {
+  list-style: none;
+}
+
+ol {
+  counter-reset: revert;
+}
+
+img {
+  max-inline-size: 100%;
+  max-block-size: 100%;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+input, textarea {
+  -webkit-user-select: auto;
+}
+
+textarea {
+  white-space: revert;
+}
+
+meter {
+  -webkit-appearance: revert;
+  appearance: revert;
+}
+
+:where(pre) {
+  all: revert;
+  box-sizing: border-box;
+}
+
+::placeholder {
+  color: unset;
+}
+
+:where([hidden]) {
+  display: none;
+}
+
+:where([contenteditable]:not([contenteditable=false])) {
+  -moz-user-modify: read-write;
+  -webkit-user-modify: read-write;
+  overflow-wrap: break-word;
+  -webkit-line-break: after-white-space;
+  -webkit-user-select: auto;
+}
+
+:where([draggable=true]) {
+  -webkit-user-drag: element;
+}
+
+:where(dialog:modal) {
+  all: revert;
+  box-sizing: border-box;
+}
+
+::-webkit-details-marker {
+  display: none;
+}
+
+.bg-primary {
+  background-color: blue;
+}
+
+.bg-secondary {
+  background-color: #DDD;
+}
+
+.bg-black {
+  background-color: #000;
+}
+
+.bg-white {
+  background-color: #FFF;
+}
+
+.bg-light-gray {
+  background-color: #EFEFEF;
+}
+
+.bg-goldenrod {
+  background-color: goldenrod;
+}
+
+.bg-warning {
+  background-color: red;
+}
+
+.bg-green {
+  background-color: green;
+}
+
+.brand-logo {
+  font-size: 60px;
+  font-weight: 600;
+  color: red;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: lightblue;
+  font-family: sans-serif;
+  font-weight: 20px;
+}
+
+h1 {
+  font-size: 60px;
+  font-weight: 900;
+}
+
+.warning-box {
+  background-color: red;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.btn {
+  background-color: blue;
+  height: 50px;
+  width: 200px;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  background-color: rgb(0, 0, 229.5);
+  transition: all 0.3s ease;
+}
+
+.info-btn {
+  background-color: #EFEFEF;
+  height: 50px;
+  width: 200px;
+  text-align: center;
+  color: #000;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.info-btn:hover {
+  background-color: rgb(215.1, 215.1, 215.1);
+  transition: all 0.3s ease;
+}
+
+.success-btn {
+  background-color: green;
+  height: 50px;
+  width: 200px;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.success-btn:hover {
+  background-color: rgb(0, 115.2, 0);
+  transition: all 0.3s ease;
+}
+
+/*# sourceMappingURL=workaholic.css.map */

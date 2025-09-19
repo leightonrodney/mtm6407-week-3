@@ -1,0 +1,27 @@
+@use '../variables';
+@use '../colors/' as colors;
+
+// These 2 are built-in Sass modules
+@use 'sass:map';
+@use 'sass:color';
+
+@mixin button ($btn-bg: map.get(colors.$all-colors, 'primary'), $btn-text-color: white) {
+    background-color: $btn-bg;
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    color: $btn-text-color;
+    font-size: variables.$font-medium;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    
+    // Nesting hover state inside the button mixin
+    &:hover {
+        // Darken the background color on hover
+        background-color: color.scale($btn-bg, $lightness: -10%);
+        transition: all 0.3s ease;
+    }   
+}

@@ -1,0 +1,41 @@
+@use 'sass:map';
+@use 'reset';
+@use 'variables';
+@use './colors' as colors;
+@use './colors/branding' as branding;
+@use './components/buttons' as buttons;
+
+
+// Marco this is the body declaration
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: variables.$kaylas-blue;
+    font-family: variables.$default-font;
+    font-weight: variables.$font-medium;
+}
+
+h1 {
+    font-size: variables.$font-xl;
+    font-weight: variables.$font-bold;
+}
+
+.warning-box {
+    background-color: variables.$warning;
+    font-size: variables.$font-large;
+    font-weight: variables.$font-bold;
+}
+
+.btn {
+    @include buttons.button;
+}
+
+.info-btn {
+    @include buttons.button(map.get(colors.$all-colors, 'light-gray'), map.get(colors.$all-colors, 'black'));
+}
+
+.success-btn {
+    @include buttons.button(map.get(colors.$all-colors, 'green'));
+}

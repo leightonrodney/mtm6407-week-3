@@ -1,0 +1,14 @@
+{
+  "name": "workaholic-css",
+  "version": "1.0.0",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass:watch": "sass --watch src/workaholic.scss css/workaholic.css",
+    "sass:build": "sass src/workaholic.scss css/workaholic.css --style compressed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A mini css framework built with Sass"
+}

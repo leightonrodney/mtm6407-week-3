@@ -1,0 +1,26 @@
+@use '../variables';
+
+$black: #000;
+$white: #FFF;
+$light-gray: #EFEFEF;
+$goldenrod: goldenrod;
+
+// Colors Map
+$all-colors: (
+   'primary': variables.$primary,
+   'secondary': variables.$secondary,
+   'black': $black,
+   'white': $white,
+   'light-gray': $light-gray,
+   'goldenrod': $goldenrod,
+   'warning': variables.$warning,
+   'green': green 
+);
+
+
+// Generate background color utility classes
+@each $name, $color in $all-colors {
+    .bg-#{$name} {
+        background-color: $color;
+    }
+}

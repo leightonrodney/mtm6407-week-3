@@ -1,0 +1,9 @@
+@use '../variables';
+
+$logo: variables.$warning;
+
+.brand-logo{
+    font-size: variables.$font-xl;
+    font-weight: variables.$font-semibold;
+    color: $logo;
+}
